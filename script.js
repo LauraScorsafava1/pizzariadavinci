@@ -33,7 +33,7 @@ const cardapio = [
     { 
       numero: 38,  
       nome: "Margherita 1",         
-      preco: "R$ 68,00", 
+      preco: "R$ 70,00", 
       detalhes: "Mussarela, parmesão, manjericão fresco e rodelas de tomate" 
     },
     { 
@@ -51,7 +51,7 @@ const cardapio = [
     { 
       numero: 46,  
       nome: "Napolitana",            
-      preco: "R$ 65,00", 
+      preco: "R$ 67,00", 
       detalhes: "Mussarela fatiada, rodelas de tomate e parmesão ralado" 
     }
   ]
@@ -62,13 +62,13 @@ const cardapio = [
     { 
       numero: 2,  
       nome: "Alho e Óleo",               
-      preco: "R$ 62,00", 
+      preco: "R$ 65,00", 
       detalhes: "Mussarela coberta com alho" 
     },
     { 
       numero: 12,  
       nome: "Búfala",          
-      preco: "R$ 80,00", 
+      preco: "R$ 85,00", 
       detalhes: "Mussarela de búfala e tomate seco" 
     },
     { 
@@ -104,19 +104,19 @@ const cardapio = [
     { 
       numero: 60,  
       nome: "Três queijos",         
-      preco: "R$ 75,00", 
+      preco: "R$ 78,00", 
       detalhes: "Provolone, parmesão e gorgonzola" 
     },
     { 
       numero: 61,  
       nome: "Quatro queijos",         
-      preco: "R$ 80,00", 
+      preco: "R$ 82,00", 
       detalhes: "Mussarela, provolone, parmesão e catupiry" 
     },
     { 
       numero: 62,  
       nome: "Cinco queijos",         
-      preco: "R$ 82,00", 
+      preco: "R$ 85,00", 
       detalhes: "Mussarela, provolone, parmesão, catupiry e gorgonzola" 
     }
   ]
@@ -127,13 +127,13 @@ const cardapio = [
     { 
       numero: 6,  
       nome: "À Moda",               
-      preco: "R$ 70,00", 
+      preco: "R$ 75,00", 
       detalhes: "Lombo, mussarela, rodelas de tomate, catupiry, manjericão e parmesão" 
     },
     { 
       numero: 9,  
       nome: "Bauru",          
-      preco: "R$ 70,00", 
+      preco: "R$ 75,00", 
       detalhes: "Presunto, mussarela e tomate fatiado" 
     },
     { 
@@ -151,7 +151,7 @@ const cardapio = [
     { 
       numero: 36,  
       nome: "La Família",               
-      preco: "R$ 70,00", 
+      preco: "R$ 75,00", 
       detalhes: "Lombinho defumado com catupiry, bacon e parmesão" 
     },
     { 
@@ -163,13 +163,13 @@ const cardapio = [
     { 
       numero: 41,  
       nome: "Milano",         
-      preco: "R$ 70,00", 
+      preco: "R$ 75,00", 
       detalhes: "Presunto, ovos, cebola, palmito e parmesão" 
     },
     { 
       numero: 48,  
       nome: "Peito de peru 1",         
-      preco: "R$ 70,00", 
+      preco: "R$ 75,00", 
       detalhes: "Peito de peru e catupiry" 
     },
     { 
@@ -181,19 +181,19 @@ const cardapio = [
     { 
       numero: 51,  
       nome: "Portuguesa",         
-      preco: "R$ 73,00", 
+      preco: "R$ 75,00", 
       detalhes: "Presunto, cebola, ovos coberta com mussarela" 
     },
     { 
       numero: 52,  
       nome: "Premiada",         
-      preco: "R$ 75,00", 
+      preco: "R$ 78,00", 
       detalhes: "Mussarela, bacon, champignon, alcaparras e parmesão" 
     },
     { 
       numero: 57,  
       nome: "Siciliana",         
-      preco: "R$ 75,00", 
+      preco: "R$ 78,00", 
       detalhes: "Mussarela, bacon, champignon, cebola ou manjericão" 
     }
   ]
@@ -202,20 +202,20 @@ const cardapio = [
   {
   "categoria": "Vegetais / Hortiças",
   "itens": [
-    { "numero": 1, "nome": "Abobrinha", "preco": "R$ 70,00", "detalhes": "Mussarela, abobrinha, parmesão e bacon" },
-    { "numero": 13, "nome": "Brasileirinha", "preco": "R$ 70,00", "detalhes": "Palmito, ervilha e cebolas com mussarela" },
+    { "numero": 1, "nome": "Abobrinha", "preco": "R$ 75,00", "detalhes": "Mussarela, abobrinha, parmesão e bacon" },
+    { "numero": 13, "nome": "Brasileirinha", "preco": "R$ 75,00", "detalhes": "Palmito, ervilha e cebolas com mussarela" },
     { "numero": 14, "nome": "Brócolis 1", "preco": "R$ 75,00", "detalhes": "Brócolis cozido, bacon, salpicado com alho frito e gorgonzola" },
-    { "numero": 15, "nome": "Brócolis 2", "preco": "R$ 70,00", "detalhes": "Brócolis cozido, bacon, salpicado com alho frito coberta com mussarela" },
-    { "numero": 16, "nome": "Brócolis 3", "preco": "R$ 70,00", "detalhes": "Brócolis cozido, bacon, salpicado com alho frito coberta com catupiry" },
+    { "numero": 15, "nome": "Brócolis 2", "preco": "R$ 75,00", "detalhes": "Brócolis cozido, bacon, salpicado com alho frito coberta com mussarela" },
+    { "numero": 16, "nome": "Brócolis 3", "preco": "R$ 75,00", "detalhes": "Brócolis cozido, bacon, salpicado com alho frito coberta com catupiry" },
     { "numero": 18, "nome": "Champignon", "preco": "R$ 70,00", "detalhes": "Cogumelos frescos cobertos com mussarela" },
     { "numero": 27, "nome": "Escarola 1", "preco": "R$ 55,00", "detalhes": "Escarola, alho e bacon" },
     { "numero": 28, "nome": "Escarola 2", "preco": "R$ 70,00", "detalhes": "Escarola temperada com alho coberta com mussarela e bacon" },
     { "numero": 29, "nome": "Escarola 3", "preco": "R$ 75,00", "detalhes": "Escarola temperada com alho e filé de anchovas com mussarela" },
-    { "numero": 30, "nome": "Especial 1", "preco": "R$ 70,00", "detalhes": "Escarola, atum, alho frito e bacon" },
-    { "numero": 31, "nome": "Especial 2", "preco": "R$ 75,00", "detalhes": "Escarola, atum, mussarela, alho e bacon" },
-    { "numero": 42, "nome": "Milho verde 1", "preco": "R$ 62,00", "detalhes": "Milho verde coberto com mussarela" },
-    { "numero": 43, "nome": "Milho verde 2", "preco": "R$ 62,00", "detalhes": "Milho verde coberto com catupiry" },
-    { "numero": 47, "nome": "Palmito", "preco": "R$ 70,00", "detalhes": "Palmito coberto com mussarela" },
+    { "numero": 30, "nome": "Especial 1", "preco": "R$ 75,00", "detalhes": "Escarola, atum, alho frito e bacon" },
+    { "numero": 31, "nome": "Especial 2", "preco": "R$ 78,00", "detalhes": "Escarola, atum, mussarela, alho e bacon" },
+    { "numero": 42, "nome": "Milho verde 1", "preco": "R$ 65,00", "detalhes": "Milho verde coberto com mussarela" },
+    { "numero": 43, "nome": "Milho verde 2", "preco": "R$ 65,00", "detalhes": "Milho verde coberto com catupiry" },
+    { "numero": 47, "nome": "Palmito", "preco": "R$ 75,00", "detalhes": "Palmito coberto com mussarela" },
     { "numero": 55, "nome": "Rúcula 1", "preco": "R$ 80,00", "detalhes": "Mussarela de búfala com rúcula e tomate seco" },
     { "numero": 56, "nome": "Rúcula 2", "preco": "R$ 75,00", "detalhes": "Mussarela, rúcula e tomate seco" }
   ]
@@ -227,13 +227,13 @@ const cardapio = [
     {
       "numero": 32,
       "nome": "Frango com catupiry",
-      "preco": "R$ 73,00",
+      "preco": "R$ 75,00",
       "detalhes": "Frango desfiado e refogado com catupiry"
     },
     {
       "numero": 35,
       "nome": "Jardineira",
-      "preco": "R$ 73,00",
+      "preco": "R$ 75,00",
       "detalhes": "Frango desfiado e refogado com mussarela"
     }
   ]
@@ -242,16 +242,16 @@ const cardapio = [
   {
   "categoria": "Embutidos / Defumados",
   "itens": [
-    { "numero": 7, "nome": "Bacon", "preco": "R$ 65,00", "detalhes": "Fatias de bacon com mussarela" },
+    { "numero": 7, "nome": "Bacon", "preco": "R$ 68,00", "detalhes": "Fatias de bacon com mussarela" },
     { "numero": 8, "nome": "Baiana", "preco": "R$ 55,00", "detalhes": "Calabresa moída, cebola e pimenta" },
-    { "numero": 10, "nome": "Bela itália 1", "preco": "R$ 62,00", "detalhes": "Calabresa moída, ovo e cebola" },
-    { "numero": 11, "nome": "Bela itália 2", "preco": "R$ 65,00", "detalhes": "Calabresa moída, ovo, catupiry e cebola" },
+    { "numero": 10, "nome": "Bela itália 1", "preco": "R$ 65,00", "detalhes": "Calabresa moída, ovo e cebola" },
+    { "numero": 11, "nome": "Bela itália 2", "preco": "R$ 70,00", "detalhes": "Calabresa moída, ovo, catupiry e cebola" },
     { "numero": 17, "nome": "Calabresa", "preco": "R$ 55,00", "detalhes": "Linguiça calabresa coberta com cebola" },
     { "numero": 20, "nome": "Catupiry com bacon", "preco": "R$ 70,00", "detalhes": "Queijo tipo catupiry e bacon" },
-    { "numero": 37, "nome": "Lombo", "preco": "R$ 65,00", "detalhes": "Lombo canadense defumado com rodas de cebola" },
+    { "numero": 37, "nome": "Lombo", "preco": "R$ 68,00", "detalhes": "Lombo canadense defumado com rodas de cebola" },
     { "numero": 44, "nome": "Modinha", "preco": "R$ 70,00", "detalhes": "Lombo defumado, cebola coberta com catupiry" },
     { "numero": 50, "nome": "Pepperoni", "preco": "R$ 78,00", "detalhes": "Mussarela e pepperoni" },
-    { "numero": 58, "nome": "Toscana", "preco": "R$ 70,00", "detalhes": "Calabresa moída coberta com mussarela" },
+    { "numero": 58, "nome": "Toscana", "preco": "R$ 75,00", "detalhes": "Calabresa moída coberta com mussarela" },
     { "numero": 64, "nome": "Romanesca 1", "preco": "R$ 55,00", "detalhes": "Calabresa fatiada e vinagrete" },
     { "numero": 65, "nome": "Romanesca 2", "preco": "R$ 65,00", "detalhes": "Calabresa moída, vinagrete e parmesão" },
     { "numero": 66, "nome": "Da Mia", "preco": "R$ 80,00", "detalhes": "Mussarela, catupiry, calabresa fatiada e parmesão" }
@@ -270,25 +270,25 @@ const cardapio = [
     {
       "numero": 4,
       "nome": "Atum",
-      "preco": "R$ 65,00",
+      "preco": "R$ 70,00",
       "detalhes": "Atum temperado e rodelas de cebola"
     },
     {
       "numero": 5,
       "nome": "Americana",
-      "preco": "R$ 75,00",
+      "preco": "R$ 78,00",
       "detalhes": "Atum, palmito, ervilhas coberta com mussarela e cebola"
     },
     {
       "numero": 21,
       "nome": "Camarão",
-      "preco": "R$ 80,00",
+      "preco": "R$ 85,00",
       "detalhes": "Camarão refogado com rodelas de cebola"
     },
     {
       "numero": 22,
       "nome": "Camarão com catupiry",
-      "preco": "R$ 85,00",
+      "preco": "R$ 90,00",
       "detalhes": "Camarão refogado e coberto com catupiry"
     },
     {
@@ -306,13 +306,13 @@ const cardapio = [
     {
       "numero": 23,
       "nome": "Calzone de catupiry",
-      "preco": "R$ 75,00",
+      "preco": "R$ 78,00",
       "detalhes": "Mussarela, catupiry e presunto"
     },
     {
       "numero": 24,
       "nome": "Calzone de frango",
-      "preco": "R$ 75,00",
+      "preco": "R$ 78,00",
       "detalhes": "Presunto, frango e catupiry"
     }
   ]
@@ -336,25 +336,25 @@ const cardapio = [
     {
       "numero": 67,
       "nome": "Brigadeiro",
-      "preco": "R$ 65,00",
-      "detalhes": "Creme de leite, pasta de brigadeiro, granulado e cereja"
+      "preco": "R$ 70,00",
+      "detalhes": "Creme de leite, recheio de chocolate forneavel, granulado e cereja"
     },
     {
       "numero": 68,
       "nome": "Da época",
-      "preco": "R$ 65,00",
+      "preco": "R$ 70,00",
       "detalhes": "Chocolate com morangos ou cereja"
     },
     {
       "numero": 69,
       "nome": "M&M'S",
-      "preco": "R$ 65,00",
+      "preco": "R$ 70,00",
       "detalhes": "Chocolate com confeitos coloridos"
     },
     {
       "numero": 70,
       "nome": "Sonho de valsa",
-      "preco": "R$ 70,00",
+      "preco": "R$ 75,00",
       "detalhes": "Creme de leite, bombom sonho de valsa e cerejas"
     }
   ]
