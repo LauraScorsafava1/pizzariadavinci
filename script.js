@@ -10,8 +10,8 @@ const promocoes = [
     badge: "Promoção 01 - Todos os Dias!",
     titulo: "Pizza Grande",
     subtitulo: "Mussarela, calabresa, catupiry scala, escarola 1, baiana, romanesca 1",
-    detalhes: "Pizza brotinho a R$ 40,00",
-    preco: "R$ 60,00",
+    detalhes: "Pizza brotinho a R$ 35,00",
+    preco: "R$ 55,00",
     whatsapp: "https://wa.me/5511985503361?text=Gostaria de pedir uma pizza da promoção 01"
   },
   {
@@ -45,7 +45,7 @@ const cardapio = [
     { 
       numero: 45,  
       nome: "Mussarela",            
-      preco: "R$ 60,00", 
+      preco: "R$ 55,00", 
       detalhes: "Mussarela em fatias bem douradas" 
     },
     { 
@@ -74,7 +74,7 @@ const cardapio = [
     { 
       numero: 19,  
       nome: "Catupiry",         
-      preco: "R$ 60,00", 
+      preco: "R$ 55,00", 
       detalhes: "Queijo tipo catupiry e azeitonas" 
     },
     { 
@@ -208,7 +208,7 @@ const cardapio = [
     { "numero": 15, "nome": "Brócolis 2", "preco": "R$ 75,00", "detalhes": "Brócolis cozido, bacon, salpicado com alho frito coberta com mussarela" },
     { "numero": 16, "nome": "Brócolis 3", "preco": "R$ 75,00", "detalhes": "Brócolis cozido, bacon, salpicado com alho frito coberta com catupiry" },
     { "numero": 18, "nome": "Champignon", "preco": "R$ 70,00", "detalhes": "Cogumelos frescos cobertos com mussarela" },
-    { "numero": 27, "nome": "Escarola 1", "preco": "R$ 60,00", "detalhes": "Escarola, alho e bacon" },
+    { "numero": 27, "nome": "Escarola 1", "preco": "R$ 55,00", "detalhes": "Escarola, alho e bacon" },
     { "numero": 28, "nome": "Escarola 2", "preco": "R$ 70,00", "detalhes": "Escarola temperada com alho coberta com mussarela e bacon" },
     { "numero": 29, "nome": "Escarola 3", "preco": "R$ 75,00", "detalhes": "Escarola temperada com alho e filé de anchovas com mussarela" },
     { "numero": 30, "nome": "Especial 1", "preco": "R$ 75,00", "detalhes": "Escarola, atum, alho frito e bacon" },
@@ -243,16 +243,16 @@ const cardapio = [
   "categoria": "Embutidos / Defumados",
   "itens": [
     { "numero": 7, "nome": "Bacon", "preco": "R$ 68,00", "detalhes": "Fatias de bacon com mussarela" },
-    { "numero": 8, "nome": "Baiana", "preco": "R$ 60,00", "detalhes": "Calabresa moída, cebola e pimenta" },
+    { "numero": 8, "nome": "Baiana", "preco": "R$ 55,00", "detalhes": "Calabresa moída, cebola e pimenta" },
     { "numero": 10, "nome": "Bela itália 1", "preco": "R$ 65,00", "detalhes": "Calabresa moída, ovo e cebola" },
     { "numero": 11, "nome": "Bela itália 2", "preco": "R$ 70,00", "detalhes": "Calabresa moída, ovo, catupiry e cebola" },
-    { "numero": 17, "nome": "Calabresa", "preco": "R$ 60,00", "detalhes": "Linguiça calabresa coberta com cebola" },
+    { "numero": 17, "nome": "Calabresa", "preco": "R$ 55,00", "detalhes": "Linguiça calabresa coberta com cebola" },
     { "numero": 20, "nome": "Catupiry com bacon", "preco": "R$ 70,00", "detalhes": "Queijo tipo catupiry e bacon" },
     { "numero": 37, "nome": "Lombo", "preco": "R$ 68,00", "detalhes": "Lombo canadense defumado com rodas de cebola" },
     { "numero": 44, "nome": "Modinha", "preco": "R$ 70,00", "detalhes": "Lombo defumado, cebola coberta com catupiry" },
     { "numero": 50, "nome": "Pepperoni", "preco": "R$ 78,00", "detalhes": "Mussarela e pepperoni" },
     { "numero": 58, "nome": "Toscana", "preco": "R$ 75,00", "detalhes": "Calabresa moída coberta com mussarela" },
-    { "numero": 64, "nome": "Romanesca 1", "preco": "R$ 60,00", "detalhes": "Calabresa fatiada e vinagrete" },
+    { "numero": 64, "nome": "Romanesca 1", "preco": "R$ 55,00", "detalhes": "Calabresa fatiada e vinagrete" },
     { "numero": 65, "nome": "Romanesca 2", "preco": "R$ 65,00", "detalhes": "Calabresa moída, vinagrete e parmesão" },
     { "numero": 66, "nome": "Da Mia", "preco": "R$ 80,00", "detalhes": "Mussarela, catupiry, calabresa fatiada e parmesão" }
   ]
